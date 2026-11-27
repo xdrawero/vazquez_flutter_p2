@@ -10,11 +10,6 @@ State<LlistaCurta> createState() => _LlistaCurta();
 }
 
 class _LlistaCurta extends State<LlistaCurta>{
-  List<Usuari> llistaUsuaris = [
-  Usuari(nom: "user1", email: "user1@gmail.com"),
-  Usuari(nom: "user2", email: "user2@gmail.com"),
-  Usuari(nom: "user3", email: "user3@gmail.com")
-  ];
 
   @override
   Widget build(BuildContext context){
@@ -30,7 +25,18 @@ class _LlistaCurta extends State<LlistaCurta>{
           ListTile(
             title: Text('Nom: ${llistaUsuaris[0].nom}',),
             subtitle: Text('Email: ${llistaUsuaris[0].email}',),
-          )
+          ),
+          Divider(),
+          ListTile(
+            title: Text('Nom: ${llistaUsuaris[1].nom}',),
+            subtitle: Text('Email: ${llistaUsuaris[1].email}',),
+          ),
+          Divider(),
+          ListTile(
+            title: Text('Nom: ${llistaUsuaris[2].nom}',),
+            subtitle: Text('Email: ${llistaUsuaris[2].email}',),
+          ),
+          Divider(),
         ],
       )
     );

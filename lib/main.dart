@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 
-import 'features/usuaris.dart';
 import 'features/llista_curta.dart';
 import 'features/llista_llarga.dart';
 
@@ -60,20 +59,3 @@ class _HomePageState extends State<HomePage>{
     );
   }
 }
-/*
-class TestWidget extends StatelessWidget {
-  const TestWidget({super.key, required this.objecte1});
-  //Atributs classe
-  final Usuari objecte1;
-
-  @override
-  Widget build(BuildContext context) {
-    //Un exemple amb ListTile. Cal tenir en compte que dins s'ha d'utilitzar la instància objecte1
-    return ListTile(
-            leading: Icon(Icons.favorite),
-            title: Text('Nom: ${objecte1.nom}',),
-            subtitle: Text('Descripció del segon element'),
-    );
-  }
-}
-*/
